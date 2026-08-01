@@ -1,0 +1,30 @@
+# ================= Python =================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# ================= C++ / CMake =================
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.o
+*.a
+*.so
+
+# ================= IDE =================
+.idea/
+.vscode/
+
+# ================= Experiment outputs =================
+*.log
+*.csv
+*.bin
+*.npy
+*.png
+*.txt
+
+# ================= OS =================
+.DS_Store
